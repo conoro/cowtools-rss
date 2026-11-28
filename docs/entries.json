@@ -1,5 +1,19 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/11/28/1",
+    "image": "https://featureassets.amuniversal.com/assets/d878c040027e0138d7ba005056a9545d",
+    "link": "https://www.thefarside.com/2026/11/28/1",
+    "published": "2026-11-28T12:01:00.000Z",
+    "title": "\"Fair is fair, Larry. ... We're out of food, we drew straws you lost.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/11/28/0",
+    "image": "https://featureassets.amuniversal.com/assets/6d144440cdd40137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/11/28/0",
+    "published": "2026-11-28T12:00:00.000Z",
+    "title": "\"Give up, Sir James. You've lost.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/11/27/4",
     "image": "https://featureassets.amuniversal.com/assets/cf173130e6f80137ce50005056a9545d",
     "link": "https://www.thefarside.com/2026/11/27/4",
@@ -684,19 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/04/4",
     "published": "2026-11-04T12:04:00.000Z",
     "title": "No caption 2026-11-04-4"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/04/3",
-    "image": "https://featureassets.amuniversal.com/assets/ee431a4a58c311ea8bf6005056a9",
-    "link": "https://www.thefarside.com/2026/11/04/3",
-    "published": "2026-11-04T12:03:00.000Z",
-    "title": "\"Two, four, six, eight, who do we appreciate \""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/04/2",
-    "image": "https://featureassets.amuniversal.com/assets/c32136e0d7400137c8a6005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/04/2",
-    "published": "2026-11-04T12:02:00.000Z",
-    "title": "\"Trim the bowl, you idiots! Trim the bowl!\""
   }
 ]
