@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/11/30/4",
+    "image": "https://featureassets.amuniversal.com/assets/a8475490fa830137d52f005056a9545d",
+    "link": "https://www.thefarside.com/2026/11/30/4",
+    "published": "2026-11-30T12:04:00.000Z",
+    "title": "No caption 2026-11-30-4"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/11/30/3",
+    "image": "https://featureassets.amuniversal.com/assets/57144050d8ba0137c959005056a9545d",
+    "link": "https://www.thefarside.com/2026/11/30/3",
+    "published": "2026-11-30T12:03:00.000Z",
+    "title": "When imprinting studies go awry"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/11/30/2",
+    "image": "https://featureassets.amuniversal.com/assets/50e35550df110137cbaf005056a9545d",
+    "link": "https://www.thefarside.com/2026/11/30/2",
+    "published": "2026-11-30T12:02:00.000Z",
+    "title": "Business lunch"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/11/30/1",
+    "image": "https://featureassets.amuniversal.com/assets/65c941b0cdd30137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/11/30/1",
+    "published": "2026-11-30T12:01:00.000Z",
+    "title": "\"And so, after being frozen in ice for almost 50,000 years, we'll ask our friend here what dramatic changes he's noticed.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/11/30/0",
+    "image": "https://featureassets.amuniversal.com/assets/57d985f0d0d10137c639005056a9545d",
+    "link": "https://www.thefarside.com/2026/11/30/0",
+    "published": "2026-11-30T12:00:00.000Z",
+    "title": "\"Okay, sir, would you like inferno or non-inferno? Ha! Just kidding. It's all inferno, of course I just get a kick out of saying that.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/11/29/1",
     "image": "https://featureassets.amuniversal.com/assets/ee4603e958c311ea8bf6005056a9",
     "link": "https://www.thefarside.com/2026/11/29/1",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/06/1",
     "published": "2026-11-06T12:01:00.000Z",
     "title": "\"I've had it, Doc! I've come all the way from Alabama with this danged thing on my knee!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/06/0",
-    "image": "https://featureassets.amuniversal.com/assets/ca2aafd0e6f80137ce50005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/06/0",
-    "published": "2026-11-06T12:00:00.000Z",
-    "title": "\"Okay, Jane, this guy you want me to go out with you say he lives alone, he doesn't have any friends, and he has a slight frothing problem. He's not a rogue, is he?\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/05/4",
-    "image": "https://featureassets.amuniversal.com/assets/c38ab700df100137cbaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/05/4",
-    "published": "2026-11-05T12:04:00.000Z",
-    "title": "Appliance healers"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/05/3",
-    "image": "https://featureassets.amuniversal.com/assets/0616a9f0e92e0137cf47005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/05/3",
-    "published": "2026-11-05T12:03:00.000Z",
-    "title": "No caption 2026-11-05-3"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/05/2",
-    "image": "https://featureassets.amuniversal.com/assets/321c9f40cdd40137c56b005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/05/2",
-    "published": "2026-11-05T12:02:00.000Z",
-    "title": "\"I told you guys to slow down and take it easy or something like this would happen.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/05/1",
-    "image": "https://featureassets.amuniversal.com/assets/95b43b9258c311ea8bf6005056a9",
-    "link": "https://www.thefarside.com/2026/11/05/1",
-    "published": "2026-11-05T12:01:00.000Z",
-    "title": "\"Just look at this room body segments everywhere!\""
   }
 ]
