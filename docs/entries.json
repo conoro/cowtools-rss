@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/01/4",
+    "image": "https://featureassets.amuniversal.com/assets/54854fb0cdd40137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/01/4",
+    "published": "2026-12-01T12:04:00.000Z",
+    "title": "\"This is General Sherman! The march to the sea is over! Turn back, I say! HALT! HAAAAAALT!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/01/3",
+    "image": "https://featureassets.amuniversal.com/assets/424a4d30ea250137cfba005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/01/3",
+    "published": "2026-12-01T12:03:00.000Z",
+    "title": "Like frozen sentries of the Serengeti, the century-old termite mounds had withstood all tests of time and foe all tests, that is, except the one involving drunken aardvarks and a stolen wrecking ball."
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/01/2",
+    "image": "https://featureassets.amuniversal.com/assets/24384970e9ef0137cf93005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/01/2",
+    "published": "2026-12-01T12:02:00.000Z",
+    "title": "\"Hello, ladies and gentlemen, Engineer Matthews here. Better take your seats and put them drinks down, 'cause around this corner we always hit some pretty bad trackulence.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/01/1",
+    "image": "https://featureassets.amuniversal.com/assets/d9ec8e60e47c0137cd9e005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/01/1",
+    "published": "2026-12-01T12:01:00.000Z",
+    "title": "\"Johnson, back off! It's an Armandia lidderdalii, all right but it's rabid!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/01/0",
+    "image": "https://featureassets.amuniversal.com/assets/e194f2f002800138d7bb005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/01/0",
+    "published": "2026-12-01T12:00:00.000Z",
+    "title": "\"And the murderer is THE BUTLER! Yes, the butler who, I'm convinced, first gored the Colonel to death before trampling him to smithereens.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/11/30/4",
     "image": "https://featureassets.amuniversal.com/assets/a8475490fa830137d52f005056a9545d",
     "link": "https://www.thefarside.com/2026/11/30/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/07/1",
     "published": "2026-11-07T12:01:00.000Z",
     "title": "Nov. 12, 1957: Kevin Wakefield, during snack time, makes kindergarten history by selecting the soda cracker over the graham."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/07/0",
-    "image": "https://featureassets.amuniversal.com/assets/165e3740d8ba0137c959005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/07/0",
-    "published": "2026-11-07T12:00:00.000Z",
-    "title": "\"Okay! I'll talk! I'll talk! Take two sticks of approximately equal size and weight rub them together at opposing angles using short, brisk strokes \""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/06/4",
-    "image": "https://featureassets.amuniversal.com/assets/80203400e92f0137cf47005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/06/4",
-    "published": "2026-11-06T12:04:00.000Z",
-    "title": "Long before his rise to fame, artist Gus Nickerson experimented with many variations on a single theme until that fateful day when a friend said, \"Gus have you tried dogs playing poker?\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/06/3",
-    "image": "https://featureassets.amuniversal.com/assets/a6cab980d0ea0137c64d005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/06/3",
-    "published": "2026-11-06T12:03:00.000Z",
-    "title": "\"We're in trouble.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/06/2",
-    "image": "https://featureassets.amuniversal.com/assets/003a8c50dcc90137caaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/06/2",
-    "published": "2026-11-06T12:02:00.000Z",
-    "title": "\"Well, we might as well put it on board although I'm not sure what use we'll have for a box of rusty nails, broken glass, and throwing darts.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/06/1",
-    "image": "https://featureassets.amuniversal.com/assets/f133de80d7410137c8a6005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/06/1",
-    "published": "2026-11-06T12:01:00.000Z",
-    "title": "\"I've had it, Doc! I've come all the way from Alabama with this danged thing on my knee!\""
   }
 ]
