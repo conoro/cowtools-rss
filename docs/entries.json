@@ -1,5 +1,19 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/05/1",
+    "image": "https://featureassets.amuniversal.com/assets/c1954320e47c0137cd9e005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/05/1",
+    "published": "2026-12-05T12:01:00.000Z",
+    "title": "Amidst congratulatory applause, Cindy leaves the group."
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/05/0",
+    "image": "https://featureassets.amuniversal.com/assets/ee46089158c311ea8bf6005056a9",
+    "link": "https://www.thefarside.com/2026/12/05/0",
+    "published": "2026-12-05T12:00:00.000Z",
+    "title": "\"Latte, Jed?\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/04/4",
     "image": "https://featureassets.amuniversal.com/assets/afd29560e4850137cda5005056a9545d",
     "link": "https://www.thefarside.com/2026/12/04/4",
@@ -684,19 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/10/4",
     "published": "2026-11-10T12:04:00.000Z",
     "title": "Suddenly, Professor Liebowitz realizes he has come to the seminar without his duck."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/10/3",
-    "image": "https://featureassets.amuniversal.com/assets/a447dbe0dcc90137caaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/10/3",
-    "published": "2026-11-10T12:03:00.000Z",
-    "title": "No caption 2026-11-10-3"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/10/2",
-    "image": "https://featureassets.amuniversal.com/assets/6eb08340fa840137d52f005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/10/2",
-    "published": "2026-11-10T12:02:00.000Z",
-    "title": "\"You know, I have a confession to make, Bernie. Win or lose, I love doing this.\""
   }
 ]
