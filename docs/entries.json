@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/07/4",
+    "image": "https://featureassets.amuniversal.com/assets/fd058ae0e4790137cd9d005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/07/4",
+    "published": "2026-12-07T12:04:00.000Z",
+    "title": "Bird cellars"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/07/3",
+    "image": "https://featureassets.amuniversal.com/assets/f3214940e6f90137ce50005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/07/3",
+    "published": "2026-12-07T12:03:00.000Z",
+    "title": "No caption 2026-12-07-3"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/07/2",
+    "image": "https://featureassets.amuniversal.com/assets/e09cd5b0dcc90137caaf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/07/2",
+    "published": "2026-12-07T12:02:00.000Z",
+    "title": "Pirate school"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/07/1",
+    "image": "https://featureassets.amuniversal.com/assets/ad20baa0e6f90137ce50005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/07/1",
+    "published": "2026-12-07T12:01:00.000Z",
+    "title": "\"Say, Anthony, this looks like a pleasant little place.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/07/0",
+    "image": "https://featureassets.amuniversal.com/assets/ca422390ea250137cfba005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/07/0",
+    "published": "2026-12-07T12:00:00.000Z",
+    "title": "No caption 2026-12-07-0"
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/06/1",
     "image": "https://featureassets.amuniversal.com/assets/c9cc7890e9ef0137cf93005056a9545d",
     "link": "https://www.thefarside.com/2026/12/06/1",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/12/1",
     "published": "2026-11-12T12:01:00.000Z",
     "title": "The rhino in repose"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/12/0",
-    "image": "https://featureassets.amuniversal.com/assets/ba56af70cdd20137c56b005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/12/0",
-    "published": "2026-11-12T12:00:00.000Z",
-    "title": "No caption 2026-11-12-0"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/11/4",
-    "image": "https://featureassets.amuniversal.com/assets/8fd967d0d8bb0137c959005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/11/4",
-    "published": "2026-11-11T12:04:00.000Z",
-    "title": "\"Let's see here. Oh! Close, but no cigar. You want the place up the road same as I told those other fellahs.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/11/3",
-    "image": "https://featureassets.amuniversal.com/assets/0ca3ce20dccb0137caaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/11/3",
-    "published": "2026-11-11T12:03:00.000Z",
-    "title": "Punk porcupines"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/11/2",
-    "image": "https://featureassets.amuniversal.com/assets/de4bfbc0cdd40137c56b005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/11/2",
-    "published": "2026-11-11T12:02:00.000Z",
-    "title": "\"Don't be alarmed, folks he's completely harmless unless something startles him.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/11/1",
-    "image": "https://featureassets.amuniversal.com/assets/390a53f0cdd50137c56b005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/11/1",
-    "published": "2026-11-11T12:01:00.000Z",
-    "title": "\"And, as you shall soon observe, we are quite proud of our test tube baby progress.\""
   }
 ]
