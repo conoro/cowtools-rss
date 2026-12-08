@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/08/4",
+    "image": "https://featureassets.amuniversal.com/assets/52635d60e6f90137ce50005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/08/4",
+    "published": "2026-12-08T12:04:00.000Z",
+    "title": "No caption 2026-12-08-4"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/08/3",
+    "image": "https://featureassets.amuniversal.com/assets/196f1750cdd30137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/08/3",
+    "published": "2026-12-08T12:03:00.000Z",
+    "title": "\"The curse of every albatross that ship's been following us for days!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/08/2",
+    "image": "https://featureassets.amuniversal.com/assets/33619b80e92f0137cf47005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/08/2",
+    "published": "2026-12-08T12:02:00.000Z",
+    "title": "Early plumbers"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/08/1",
+    "image": "https://featureassets.amuniversal.com/assets/2cf73180cdd40137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/08/1",
+    "published": "2026-12-08T12:01:00.000Z",
+    "title": "\"That won't be necessary, Carl. I think we can safely conclude that they're definitely not afraid of mice.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/08/0",
+    "image": "https://featureassets.amuniversal.com/assets/46ae5f20e85a0137cedf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/08/0",
+    "published": "2026-12-08T12:00:00.000Z",
+    "title": "\"Oh, man! You must be looking for Apartment 3-G, Mary Worth, or one of those serious-type cartoons.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/07/4",
     "image": "https://featureassets.amuniversal.com/assets/fd058ae0e4790137cd9d005056a9545d",
     "link": "https://www.thefarside.com/2026/12/07/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/13/1",
     "published": "2026-11-13T12:01:00.000Z",
     "title": "\"Look out, Thak! It's a a Dang! Never can pronounce those things!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/13/0",
-    "image": "https://featureassets.amuniversal.com/assets/5b7024f0e85c0137cedf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/13/0",
-    "published": "2026-11-13T12:00:00.000Z",
-    "title": "\"Got him, Byron! It's something in the Vespula genus, all right and ooooweeeee does he look mad!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/12/4",
-    "image": "https://featureassets.amuniversal.com/assets/e49aaac0ea250137cfba005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/12/4",
-    "published": "2026-11-12T12:04:00.000Z",
-    "title": "Despite his repeated efforts to explain things to her, Satan could never dissuade his mother from offering cookies and milk to the accursed."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/12/3",
-    "image": "https://featureassets.amuniversal.com/assets/3a29b420df110137cbaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/12/3",
-    "published": "2026-11-12T12:03:00.000Z",
-    "title": "\"Wawa!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/12/2",
-    "image": "https://featureassets.amuniversal.com/assets/6a602fe0dcca0137caaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/12/2",
-    "published": "2026-11-12T12:02:00.000Z",
-    "title": "\"Open the gate! It's a big wiener dog!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/12/1",
-    "image": "https://featureassets.amuniversal.com/assets/ade4b120dcca0137caaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/12/1",
-    "published": "2026-11-12T12:01:00.000Z",
-    "title": "The rhino in repose"
   }
 ]
