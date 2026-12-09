@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/09/4",
+    "image": "https://featureassets.amuniversal.com/assets/cb1debb0e9ef0137cf93005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/09/4",
+    "published": "2026-12-09T12:04:00.000Z",
+    "title": "Clark's mother"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/09/3",
+    "image": "https://featureassets.amuniversal.com/assets/30840410df120137cbaf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/09/3",
+    "published": "2026-12-09T12:03:00.000Z",
+    "title": "The portrait of Dorian Cow"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/09/2",
+    "image": "https://featureassets.amuniversal.com/assets/1caa8600e9ef0137cf93005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/09/2",
+    "published": "2026-12-09T12:02:00.000Z",
+    "title": "\"Oh, this is so exciting! ... You know, no one's played that thing for years!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/09/1",
+    "image": "https://featureassets.amuniversal.com/assets/67bacd00ea250137cfba005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/09/1",
+    "published": "2026-12-09T12:01:00.000Z",
+    "title": "When things got slow in the midday heat, Arnie would often break out his trunk puppet."
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/09/0",
+    "image": "https://featureassets.amuniversal.com/assets/372db540e3ae0137cd49005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/09/0",
+    "published": "2026-12-09T12:00:00.000Z",
+    "title": "Ineffective tools of persuasion"
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/08/4",
     "image": "https://featureassets.amuniversal.com/assets/52635d60e6f90137ce50005056a9545d",
     "link": "https://www.thefarside.com/2026/12/08/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/14/1",
     "published": "2026-11-14T12:01:00.000Z",
     "title": "No caption 2026-11-14-1"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/14/0",
-    "image": "https://featureassets.amuniversal.com/assets/43123210e3af0137cd49005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/14/0",
-    "published": "2026-11-14T12:00:00.000Z",
-    "title": "\"No doubt about it, boys. See these markings on the bottom? This is an Apache pie pan!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/13/4",
-    "image": "https://featureassets.amuniversal.com/assets/9d90b5e0e3ae0137cd49005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/13/4",
-    "published": "2026-11-13T12:04:00.000Z",
-    "title": "The bribe of Frankenstein"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/13/3",
-    "image": "https://featureassets.amuniversal.com/assets/d54be720e3ad0137cd49005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/13/3",
-    "published": "2026-11-13T12:03:00.000Z",
-    "title": "And for the rest of his life, the young reptile suffered deep emotional scars."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/13/2",
-    "image": "https://featureassets.amuniversal.com/assets/dbe6d060d7410137c8a6005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/13/2",
-    "published": "2026-11-13T12:02:00.000Z",
-    "title": "Museums of the future"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/13/1",
-    "image": "https://featureassets.amuniversal.com/assets/f8bc2440dcc90137caaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/13/1",
-    "published": "2026-11-13T12:01:00.000Z",
-    "title": "\"Look out, Thak! It's a a Dang! Never can pronounce those things!\""
   }
 ]
