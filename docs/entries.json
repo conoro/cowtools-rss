@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/10/4",
+    "image": "https://featureassets.amuniversal.com/assets/6ae85960cdd30137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/10/4",
+    "published": "2026-12-10T12:04:00.000Z",
+    "title": "No caption 2026-12-10-4"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/10/3",
+    "image": "https://featureassets.amuniversal.com/assets/8f4333e0d0d10137c639005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/10/3",
+    "published": "2026-12-10T12:03:00.000Z",
+    "title": "\"Mr. Osborne, may I be excused? My brain is full.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/10/2",
+    "image": "https://featureassets.amuniversal.com/assets/627f7e90e9ef0137cf93005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/10/2",
+    "published": "2026-12-10T12:02:00.000Z",
+    "title": "After being frozen in ice for 10,000 years, Thag promotes his autobiography."
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/10/1",
+    "image": "https://featureassets.amuniversal.com/assets/27a530d0df100137cbaf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/10/1",
+    "published": "2026-12-10T12:01:00.000Z",
+    "title": "\"Whoa! Gotta go, Karen. Think I've caught somethin' pretty big.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/10/0",
+    "image": "https://featureassets.amuniversal.com/assets/99592590fa840137d52f005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/10/0",
+    "published": "2026-12-10T12:00:00.000Z",
+    "title": "\"C'mon, c'mon! You've done this a hundred times, Uzula; the vines always snap you back just before you hit. Remember, that's National Geographic down there.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/09/4",
     "image": "https://featureassets.amuniversal.com/assets/cb1debb0e9ef0137cf93005056a9545d",
     "link": "https://www.thefarside.com/2026/12/09/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/16/2",
     "published": "2026-11-16T12:02:00.000Z",
     "title": "Mankind arrives on Earth"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/16/1",
-    "image": "https://featureassets.amuniversal.com/assets/b02573b0e6f70137ce50005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/16/1",
-    "published": "2026-11-16T12:01:00.000Z",
-    "title": "Suddenly, on a national talk show in front of millions of viewers, Dick Clark ages 200 years in 30 seconds."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/16/0",
-    "image": "https://featureassets.amuniversal.com/assets/935a82d0e9ef0137cf93005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/16/0",
-    "published": "2026-11-16T12:00:00.000Z",
-    "title": "Some anthropologists believe that the discoveries of fire, shelter, and language were almost simultaneous."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/15/1",
-    "image": "https://featureassets.amuniversal.com/assets/1a9d11e0d0f70137c652005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/15/1",
-    "published": "2026-11-15T12:01:00.000Z",
-    "title": "School for the Mechanically Declined"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/15/0",
-    "image": "https://featureassets.amuniversal.com/assets/3afa56b0e85b0137cedf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/15/0",
-    "published": "2026-11-15T12:00:00.000Z",
-    "title": "\"... And please let Mom, Dad, Rex, Ginger, Tucker, me, and all the rest of the family see color.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/14/1",
-    "image": "https://featureassets.amuniversal.com/assets/c03b0bf0d7410137c8a6005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/14/1",
-    "published": "2026-11-14T12:01:00.000Z",
-    "title": "No caption 2026-11-14-1"
   }
 ]
