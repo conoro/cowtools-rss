@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/11/4",
+    "image": "https://featureassets.amuniversal.com/assets/29e8b100cdd50137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/11/4",
+    "published": "2026-12-11T12:04:00.000Z",
+    "title": "\"Hey! What's this Drosophila melanogaster doing in my soup?\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/11/3",
+    "image": "https://featureassets.amuniversal.com/assets/95acc6e758c311ea8bf6005056a9",
+    "link": "https://www.thefarside.com/2026/12/11/3",
+    "published": "2026-12-11T12:03:00.000Z",
+    "title": "\"Gesundheit!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/11/2",
+    "image": "https://featureassets.amuniversal.com/assets/a97cf4f0cdd20137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/11/2",
+    "published": "2026-12-11T12:02:00.000Z",
+    "title": "\"Say, Ernie that looks like Sally across the street. And she's with some guy.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/11/1",
+    "image": "https://featureassets.amuniversal.com/assets/6c06bc90df110137cbaf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/11/1",
+    "published": "2026-12-11T12:01:00.000Z",
+    "title": "\"Airrrrr spearrrr airrrrr spearrrr! \""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/11/0",
+    "image": "https://featureassets.amuniversal.com/assets/9ec0efb0d8b90137c959005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/11/0",
+    "published": "2026-12-11T12:00:00.000Z",
+    "title": "No caption 2026-12-11-0"
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/10/4",
     "image": "https://featureassets.amuniversal.com/assets/6ae85960cdd30137c56b005056a9545d",
     "link": "https://www.thefarside.com/2026/12/10/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/17/2",
     "published": "2026-11-17T12:02:00.000Z",
     "title": "As a young colt, Mr. Ed was often sent to the hall for speaking out of turn."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/17/1",
-    "image": "https://featureassets.amuniversal.com/assets/4d876e30e9ee0137cf93005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/17/1",
-    "published": "2026-11-17T12:01:00.000Z",
-    "title": "Snake department stores"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/17/0",
-    "image": "https://featureassets.amuniversal.com/assets/54aed810ea250137cfba005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/17/0",
-    "published": "2026-11-17T12:00:00.000Z",
-    "title": "\"First that cretin Foster and now that jerk Cummings has instantly evaporated! I tell you, Ms. Goodman, without a doubt, I'm looking at an authentic, full-fledged wishing star!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/16/4",
-    "image": "https://featureassets.amuniversal.com/assets/b1bb1710e85b0137cedf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/16/4",
-    "published": "2026-11-16T12:04:00.000Z",
-    "title": "\"My marriage is in trouble, Barbara. You ever tried communicating with a hammerhead?\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/16/3",
-    "image": "https://featureassets.amuniversal.com/assets/e4475460e92d0137cf47005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/16/3",
-    "published": "2026-11-16T12:03:00.000Z",
-    "title": "\"Well, I'm not sure we can afford stomach insurance right now we're trying to put the kids through the small intestine.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/16/2",
-    "image": "https://featureassets.amuniversal.com/assets/12aac050d0f70137c652005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/16/2",
-    "published": "2026-11-16T12:02:00.000Z",
-    "title": "Mankind arrives on Earth"
   }
 ]
