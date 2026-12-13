@@ -1,5 +1,19 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/12/1",
+    "image": "https://featureassets.amuniversal.com/assets/485e43a0dcca0137caaf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/12/1",
+    "published": "2026-12-12T12:01:00.000Z",
+    "title": "\"Sidney! I made a mistake! Deposit the $50 check into savings, and put the $500 in cash into checking!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/12/0",
+    "image": "https://featureassets.amuniversal.com/assets/2835c0e0cdd30137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/12/0",
+    "published": "2026-12-12T12:00:00.000Z",
+    "title": "\"And while you're out there, bring in a couple of them frozen dinners.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/11/4",
     "image": "https://featureassets.amuniversal.com/assets/29e8b100cdd50137c56b005056a9545d",
     "link": "https://www.thefarside.com/2026/12/11/4",
@@ -684,19 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/17/4",
     "published": "2026-11-17T12:04:00.000Z",
     "title": "Danook shows off his Swiss Army Rock."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/17/3",
-    "image": "https://featureassets.amuniversal.com/assets/52ade6e0e92e0137cf47005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/17/3",
-    "published": "2026-11-17T12:03:00.000Z",
-    "title": "High above the hushed crowd, Rex tried to remain focused. Still, he couldn't shake one nagging thought: He was an old dog and this was a new trick."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/17/2",
-    "image": "https://featureassets.amuniversal.com/assets/df9ea180e3ae0137cd49005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/17/2",
-    "published": "2026-11-17T12:02:00.000Z",
-    "title": "As a young colt, Mr. Ed was often sent to the hall for speaking out of turn."
   }
 ]
