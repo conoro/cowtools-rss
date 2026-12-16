@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/16/4",
+    "image": "https://featureassets.amuniversal.com/assets/85bb6210e3ad0137cd49005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/16/4",
+    "published": "2026-12-16T12:04:00.000Z",
+    "title": "Wendall Zurkowitz: slave to the waffle light"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/16/3",
+    "image": "https://featureassets.amuniversal.com/assets/dc390910e4850137cda5005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/16/3",
+    "published": "2026-12-16T12:03:00.000Z",
+    "title": "\"So! Let's do this again real soon.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/16/2",
+    "image": "https://featureassets.amuniversal.com/assets/5fd734b0e85a0137cedf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/16/2",
+    "published": "2026-12-16T12:02:00.000Z",
+    "title": "\"Well, what d'ya know! I'm a follower, too!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/16/1",
+    "image": "https://featureassets.amuniversal.com/assets/519a3d70e85c0137cedf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/16/1",
+    "published": "2026-12-16T12:01:00.000Z",
+    "title": "\"Wait, wait, wait I'm confused. ... Bob, you're the one who's claiming your Siamese twin, Frank, changes into a werewolf every full moon?\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/16/0",
+    "image": "https://featureassets.amuniversal.com/assets/d6b1e2a0e9ee0137cf93005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/16/0",
+    "published": "2026-12-16T12:00:00.000Z",
+    "title": "\"Okay, time for lunch. And Dwayne here will be dismissing you by row number, since he's the alpha wolf today.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/15/4",
     "image": "https://featureassets.amuniversal.com/assets/a8b78050cdd30137c56b005056a9545d",
     "link": "https://www.thefarside.com/2026/12/15/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/21/1",
     "published": "2026-11-21T12:01:00.000Z",
     "title": "\"Reuben! The Johnsons are here! You come up this instant ... or I'll get the hose!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/21/0",
-    "image": "https://featureassets.amuniversal.com/assets/e499f3c0dcca0137caaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/21/0",
-    "published": "2026-11-21T12:00:00.000Z",
-    "title": "French mammoth"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/20/4",
-    "image": "https://featureassets.amuniversal.com/assets/1aac660002820138d7bb005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/20/4",
-    "published": "2026-11-20T12:04:00.000Z",
-    "title": "Moses parting his hair"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/20/3",
-    "image": "https://featureassets.amuniversal.com/assets/e40c1850027e0138d7ba005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/20/3",
-    "published": "2026-11-20T12:03:00.000Z",
-    "title": "No caption 2026-11-20-3"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/20/2",
-    "image": "https://featureassets.amuniversal.com/assets/99bd1020d7400137c8a6005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/20/2",
-    "published": "2026-11-20T12:02:00.000Z",
-    "title": "\"What did I say, Boris? These new uniforms are a crock!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/20/1",
-    "image": "https://featureassets.amuniversal.com/assets/c94941d0df0f0137cbaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/20/1",
-    "published": "2026-11-20T12:01:00.000Z",
-    "title": "Clowns of the animal world"
   }
 ]
