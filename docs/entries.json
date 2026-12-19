@@ -1,5 +1,19 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/19/1",
+    "image": "https://featureassets.amuniversal.com/assets/6aa2bcc0cdd60137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/19/1",
+    "published": "2026-12-19T12:01:00.000Z",
+    "title": "Never, never do this."
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/19/0",
+    "image": "https://featureassets.amuniversal.com/assets/96931760e92d0137cf47005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/19/0",
+    "published": "2026-12-19T12:00:00.000Z",
+    "title": "\"Bad guy comin' in, Arnie! Minor key!\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/18/4",
     "image": "https://featureassets.amuniversal.com/assets/9a860920cdd20137c56b005056a9545d",
     "link": "https://www.thefarside.com/2026/12/18/4",
@@ -684,19 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/24/4",
     "published": "2026-11-24T12:04:00.000Z",
     "title": "\"Mom said no sitting on the edge, Wayne.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/24/3",
-    "image": "https://featureassets.amuniversal.com/assets/c4631870e6f70137ce50005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/24/3",
-    "published": "2026-11-24T12:03:00.000Z",
-    "title": "No caption 2026-11-24-3"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/24/2",
-    "image": "https://featureassets.amuniversal.com/assets/183118f0e6f80137ce50005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/24/2",
-    "published": "2026-11-24T12:02:00.000Z",
-    "title": "\"It's a fax from your dog, Mr. Dansworth. It looks like your cat.\""
   }
 ]
