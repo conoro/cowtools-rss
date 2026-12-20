@@ -1,5 +1,19 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/20/1",
+    "image": "https://featureassets.amuniversal.com/assets/f54a8a30c1de0137c0ee005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/20/1",
+    "published": "2026-12-20T12:01:00.000Z",
+    "title": "\"Anybody else? This here's a school for buffalo hunters and anyone who so much as utters the word ‘bison' can join Morgenstern in the corner!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/20/0",
+    "image": "https://featureassets.amuniversal.com/assets/ca4c09d043e9013a8d2c005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/20/0",
+    "published": "2026-12-20T12:00:00.000Z",
+    "title": "No caption 2026-12-20-0"
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/19/1",
     "image": "https://featureassets.amuniversal.com/assets/6aa2bcc0cdd60137c56b005056a9545d",
     "link": "https://www.thefarside.com/2026/12/19/1",
@@ -684,19 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/25/1",
     "published": "2026-11-25T12:01:00.000Z",
     "title": "No caption 2026-11-25-1"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/25/0",
-    "image": "https://featureassets.amuniversal.com/assets/29f454d0e6f90137ce50005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/25/0",
-    "published": "2026-11-25T12:00:00.000Z",
-    "title": "\"You're in luck! This place just came on the market a few days ago. The previous owners had their heads chopped off.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/24/4",
-    "image": "https://featureassets.amuniversal.com/assets/e8411800fa840137d52f005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/24/4",
-    "published": "2026-11-24T12:04:00.000Z",
-    "title": "\"Mom said no sitting on the edge, Wayne.\""
   }
 ]
