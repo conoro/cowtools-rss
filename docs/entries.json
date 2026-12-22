@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/22/4",
+    "image": "https://featureassets.amuniversal.com/assets/92928650e4780137cd9d005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/22/4",
+    "published": "2026-12-22T12:04:00.000Z",
+    "title": "No caption 2026-12-22-4"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/22/3",
+    "image": "https://featureassets.amuniversal.com/assets/68741f90cdd40137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/22/3",
+    "published": "2026-12-22T12:03:00.000Z",
+    "title": "\"Knock, knock, knock ding-dong, ding-dong anybody home? knock, knock, knock \""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/22/2",
+    "image": "https://featureassets.amuniversal.com/assets/b2f094a0ea240137cfba005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/22/2",
+    "published": "2026-12-22T12:02:00.000Z",
+    "title": "\"Hey! You don't tell me what makes 'er tick! I know what makes 'er tick, sonny boy!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/22/1",
+    "image": "https://featureassets.amuniversal.com/assets/41d83640e3af0137cd49005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/22/1",
+    "published": "2026-12-22T12:01:00.000Z",
+    "title": "\"Yes, yes, I know that, Sidney everybody knows that! But look: Four wrongs squared, minus two wrongs to the fourth power, divided by this formula, do make a right.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/22/0",
+    "image": "https://featureassets.amuniversal.com/assets/a6351120d7410137c8a6005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/22/0",
+    "published": "2026-12-22T12:00:00.000Z",
+    "title": "\"My reflection? Look at yours, Randy. You look like some big, fat swamp thing.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/21/4",
     "image": "https://featureassets.amuniversal.com/assets/66e04530df110137cbaf005056a9545d",
     "link": "https://www.thefarside.com/2026/12/21/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/27/1",
     "published": "2026-11-27T12:01:00.000Z",
     "title": "\"Everyone can just put down their loot and plunder, and Sven here yes, old Sven, who was in charge of reading the tide chart has something to say to us all.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/27/0",
-    "image": "https://featureassets.amuniversal.com/assets/9ee39700e3ae0137cd49005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/27/0",
-    "published": "2026-11-27T12:00:00.000Z",
-    "title": "\"Crimony! I must've been tangled in some bimbo's hair for more than two hours!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/26/4",
-    "image": "https://featureassets.amuniversal.com/assets/42105420cdd50137c56b005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/26/4",
-    "published": "2026-11-26T12:04:00.000Z",
-    "title": "\"I can't believe this! Can't anyone here get the lid off the mayonnaise?\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/26/3",
-    "image": "https://featureassets.amuniversal.com/assets/ded262b0d7410137c8a6005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/26/3",
-    "published": "2026-11-26T12:03:00.000Z",
-    "title": "\"Okay, everyone, dig in and you kids watch for stingers.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/26/2",
-    "image": "https://featureassets.amuniversal.com/assets/7d56bca0fa850137d52f005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/26/2",
-    "published": "2026-11-26T12:02:00.000Z",
-    "title": "\"Hey! I'm trying to pass the potatoes! Remember, my forearms are just as useless as yours!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/26/1",
-    "image": "https://featureassets.amuniversal.com/assets/feb12370e3ae0137cd49005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/26/1",
-    "published": "2026-11-26T12:01:00.000Z",
-    "title": "Helen paused. With an audible \"wumph,\" Muffy's familiar yipping had ended, and only the sounds of Ed's football game now emanated from the living room."
   }
 ]
