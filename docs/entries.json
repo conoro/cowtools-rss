@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/23/4",
+    "image": "https://featureassets.amuniversal.com/assets/81a1a580e85b0137cedf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/23/4",
+    "published": "2026-12-23T12:04:00.000Z",
+    "title": "At Mount Stoogemore"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/23/3",
+    "image": "https://featureassets.amuniversal.com/assets/4fb509b0d8bb0137c959005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/23/3",
+    "published": "2026-12-23T12:03:00.000Z",
+    "title": "\"What the? Another little casket?\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/23/2",
+    "image": "https://featureassets.amuniversal.com/assets/df7aed70fa830137d52f005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/23/2",
+    "published": "2026-12-23T12:02:00.000Z",
+    "title": "No caption 2026-12-23-2"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/23/1",
+    "image": "https://featureassets.amuniversal.com/assets/d07cdfd0e6f80137ce50005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/23/1",
+    "published": "2026-12-23T12:01:00.000Z",
+    "title": "No caption 2026-12-23-1"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/23/0",
+    "image": "https://featureassets.amuniversal.com/assets/7c563d30e9ef0137cf93005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/23/0",
+    "published": "2026-12-23T12:00:00.000Z",
+    "title": "\"Most interesting, ma'am you've identified the defendant as the one you saw running from the scene. I take it, then, that you're unaware that my client is a walking stick?\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/22/4",
     "image": "https://featureassets.amuniversal.com/assets/92928650e4780137cd9d005056a9545d",
     "link": "https://www.thefarside.com/2026/12/22/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/11/28/1",
     "published": "2026-11-28T12:01:00.000Z",
     "title": "\"Fair is fair, Larry. ... We're out of food, we drew straws you lost.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/28/0",
-    "image": "https://featureassets.amuniversal.com/assets/6d144440cdd40137c56b005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/28/0",
-    "published": "2026-11-28T12:00:00.000Z",
-    "title": "\"Give up, Sir James. You've lost.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/27/4",
-    "image": "https://featureassets.amuniversal.com/assets/cf173130e6f80137ce50005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/27/4",
-    "published": "2026-11-27T12:04:00.000Z",
-    "title": "Suddenly, two bystanders stuck their heads inside the frame and ruined one of the funniest cartoons ever."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/27/3",
-    "image": "https://featureassets.amuniversal.com/assets/48efe910df100137cbaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/27/3",
-    "published": "2026-11-27T12:03:00.000Z",
-    "title": "Brain aerobics"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/27/2",
-    "image": "https://featureassets.amuniversal.com/assets/e06343c0027e0138d7ba005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/27/2",
-    "published": "2026-11-27T12:02:00.000Z",
-    "title": "No caption 2026-11-27-2"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/27/1",
-    "image": "https://featureassets.amuniversal.com/assets/1bd0f9c0ea260137cfba005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/27/1",
-    "published": "2026-11-27T12:01:00.000Z",
-    "title": "\"Everyone can just put down their loot and plunder, and Sven here yes, old Sven, who was in charge of reading the tide chart has something to say to us all.\""
   }
 ]
