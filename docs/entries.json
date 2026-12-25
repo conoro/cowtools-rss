@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/25/4",
+    "image": "https://featureassets.amuniversal.com/assets/535a5e40ea250137cfba005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/25/4",
+    "published": "2026-12-25T12:04:00.000Z",
+    "title": "Mexico City, Christmas morning, 1837: Santa Anna's son, Juan, receives the original Davy Crockett hat."
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/25/3",
+    "image": "https://featureassets.amuniversal.com/assets/a57deca0e9ee0137cf93005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/25/3",
+    "published": "2026-12-25T12:03:00.000Z",
+    "title": "Santa arrives in the New World."
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/25/2",
+    "image": "https://featureassets.amuniversal.com/assets/a9470cb0cdd50137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/25/2",
+    "published": "2026-12-25T12:02:00.000Z",
+    "title": "\"Hello, I'm Clarence Jones from Bill's office and Oh! Hey! Mistletoe!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/25/1",
+    "image": "https://featureassets.amuniversal.com/assets/3a3f71f0a61b01396268005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/25/1",
+    "published": "2026-12-25T12:01:00.000Z",
+    "title": "No caption 2026-12-25-1"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/25/0",
+    "image": "https://featureassets.amuniversal.com/assets/ab4f0a80cdd40137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/25/0",
+    "published": "2026-12-25T12:00:00.000Z",
+    "title": "No caption 2026-12-25-0"
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/24/4",
     "image": "https://featureassets.amuniversal.com/assets/21a67860e85c0137cedf005056a9545d",
     "link": "https://www.thefarside.com/2026/12/24/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/12/01/2",
     "published": "2026-12-01T12:02:00.000Z",
     "title": "\"Hello, ladies and gentlemen, Engineer Matthews here. Better take your seats and put them drinks down, 'cause around this corner we always hit some pretty bad trackulence.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/01/1",
-    "image": "https://featureassets.amuniversal.com/assets/d9ec8e60e47c0137cd9e005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/01/1",
-    "published": "2026-12-01T12:01:00.000Z",
-    "title": "\"Johnson, back off! It's an Armandia lidderdalii, all right but it's rabid!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/01/0",
-    "image": "https://featureassets.amuniversal.com/assets/e194f2f002800138d7bb005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/01/0",
-    "published": "2026-12-01T12:00:00.000Z",
-    "title": "\"And the murderer is THE BUTLER! Yes, the butler who, I'm convinced, first gored the Colonel to death before trampling him to smithereens.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/30/4",
-    "image": "https://featureassets.amuniversal.com/assets/a8475490fa830137d52f005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/30/4",
-    "published": "2026-11-30T12:04:00.000Z",
-    "title": "No caption 2026-11-30-4"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/30/3",
-    "image": "https://featureassets.amuniversal.com/assets/57144050d8ba0137c959005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/30/3",
-    "published": "2026-11-30T12:03:00.000Z",
-    "title": "When imprinting studies go awry"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/11/30/2",
-    "image": "https://featureassets.amuniversal.com/assets/50e35550df110137cbaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/11/30/2",
-    "published": "2026-11-30T12:02:00.000Z",
-    "title": "Business lunch"
   }
 ]
