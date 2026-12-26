@@ -1,5 +1,19 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/26/1",
+    "image": "https://featureassets.amuniversal.com/assets/42b5fa60d8ba0137c959005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/26/1",
+    "published": "2026-12-26T12:01:00.000Z",
+    "title": "\"Okay, Wellington. I'm comfortable with my grip if you are. Have you made a wish?\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/26/0",
+    "image": "https://featureassets.amuniversal.com/assets/5c9b23d0d7400137c8a6005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/26/0",
+    "published": "2026-12-26T12:00:00.000Z",
+    "title": "\"Well, look who's here. God's gift to warthogs.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/25/4",
     "image": "https://featureassets.amuniversal.com/assets/535a5e40ea250137cfba005056a9545d",
     "link": "https://www.thefarside.com/2026/12/25/4",
@@ -684,19 +698,5 @@
     "link": "https://www.thefarside.com/2026/12/01/4",
     "published": "2026-12-01T12:04:00.000Z",
     "title": "\"This is General Sherman! The march to the sea is over! Turn back, I say! HALT! HAAAAAALT!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/01/3",
-    "image": "https://featureassets.amuniversal.com/assets/424a4d30ea250137cfba005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/01/3",
-    "published": "2026-12-01T12:03:00.000Z",
-    "title": "Like frozen sentries of the Serengeti, the century-old termite mounds had withstood all tests of time and foe all tests, that is, except the one involving drunken aardvarks and a stolen wrecking ball."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/01/2",
-    "image": "https://featureassets.amuniversal.com/assets/24384970e9ef0137cf93005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/01/2",
-    "published": "2026-12-01T12:02:00.000Z",
-    "title": "\"Hello, ladies and gentlemen, Engineer Matthews here. Better take your seats and put them drinks down, 'cause around this corner we always hit some pretty bad trackulence.\""
   }
 ]
