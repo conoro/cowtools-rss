@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/28/4",
+    "image": "https://featureassets.amuniversal.com/assets/78c87750acfd0139643c005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/28/4",
+    "published": "2026-12-28T12:04:00.000Z",
+    "title": "\"Well, actually, Doreen, I rather resent being called a ‘swamp thing.' I prefer the term ‘wetlands-challenged mutant.'\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/28/3",
+    "image": "https://featureassets.amuniversal.com/assets/299427f0d8ba0137c959005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/28/3",
+    "published": "2026-12-28T12:03:00.000Z",
+    "title": "\"Relax, Worthington. As the warm, moist air from the jungle enters the cave, the cool, denser air inside forces it to rise, resulting in turbulence that sounds not unlike heavy breathing.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/28/2",
+    "image": "https://featureassets.amuniversal.com/assets/d45d0140e8590137cedf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/28/2",
+    "published": "2026-12-28T12:02:00.000Z",
+    "title": "\"Mayday! Mayday! This is Flight 97! I'm in trouble! My second engine's on fire, my landing gear's jammed, and my worthless copilot's frozen!\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/28/1",
+    "image": "https://featureassets.amuniversal.com/assets/c7953c20e4850137cda5005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/28/1",
+    "published": "2026-12-28T12:01:00.000Z",
+    "title": "Aladdin's lamp, end table, and sofa"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/28/0",
+    "image": "https://featureassets.amuniversal.com/assets/79c14100d0d10137c639005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/28/0",
+    "published": "2026-12-28T12:00:00.000Z",
+    "title": "\"Go back to sleep, Chuck. You're just havin' a nightmare of course, we are still in hell.\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/27/1",
     "image": "https://featureassets.amuniversal.com/assets/ee432a8b58c311ea8bf6005056a9",
     "link": "https://www.thefarside.com/2026/12/27/1",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/12/04/1",
     "published": "2026-12-04T12:01:00.000Z",
     "title": "No caption 2026-12-04-1"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/04/0",
-    "image": "https://featureassets.amuniversal.com/assets/e97b9860e92e0137cf47005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/04/0",
-    "published": "2026-12-04T12:00:00.000Z",
-    "title": "Calf delinquents"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/03/4",
-    "image": "https://featureassets.amuniversal.com/assets/11d9bef0e85c0137cedf005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/03/4",
-    "published": "2026-12-03T12:04:00.000Z",
-    "title": "Acts of God"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/03/3",
-    "image": "https://featureassets.amuniversal.com/assets/ee47f55358c311ea8bf6005056a9",
-    "link": "https://www.thefarside.com/2026/12/03/3",
-    "published": "2026-12-03T12:03:00.000Z",
-    "title": "\"Hold it right there, Doreen! Leave if you must but the dog stays!\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/03/2",
-    "image": "https://featureassets.amuniversal.com/assets/9ef32840d1b30137c6a2005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/03/2",
-    "published": "2026-12-03T12:02:00.000Z",
-    "title": "No caption 2026-12-03-2"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/03/1",
-    "image": "https://featureassets.amuniversal.com/assets/4fb30e20fa880137d531005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/03/1",
-    "published": "2026-12-03T12:01:00.000Z",
-    "title": "No caption 2026-12-03-1"
   }
 ]
