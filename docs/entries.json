@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/29/4",
+    "image": "https://featureassets.amuniversal.com/assets/684aeac0d0d10137c639005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/29/4",
+    "published": "2026-12-29T12:04:00.000Z",
+    "title": "Dog hell"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/29/3",
+    "image": "https://featureassets.amuniversal.com/assets/b1ee5c90df100137cbaf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/29/3",
+    "published": "2026-12-29T12:03:00.000Z",
+    "title": "Same planet, different worlds"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/29/2",
+    "image": "https://featureassets.amuniversal.com/assets/f7a59830e9ef0137cf93005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/29/2",
+    "published": "2026-12-29T12:02:00.000Z",
+    "title": "It was a tough frontier town; but later, after the arrival of the Earp brothers, things calmed down, and the town's name was shortened to simply Dodge City."
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/29/1",
+    "image": "https://featureassets.amuniversal.com/assets/189ed550d7410137c8a6005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/29/1",
+    "published": "2026-12-29T12:01:00.000Z",
+    "title": "Stupid birds"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/29/0",
+    "image": "https://featureassets.amuniversal.com/assets/ee45f8ee58c311ea8bf6005056a9",
+    "link": "https://www.thefarside.com/2026/12/29/0",
+    "published": "2026-12-29T12:00:00.000Z",
+    "title": "Suddenly, through forces not yet fully understood, Darren Belsky's apartment became the center of a new black hole."
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/28/4",
     "image": "https://featureassets.amuniversal.com/assets/78c87750acfd0139643c005056a9545d",
     "link": "https://www.thefarside.com/2026/12/28/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/12/05/1",
     "published": "2026-12-05T12:01:00.000Z",
     "title": "Amidst congratulatory applause, Cindy leaves the group."
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/05/0",
-    "image": "https://featureassets.amuniversal.com/assets/ee46089158c311ea8bf6005056a9",
-    "link": "https://www.thefarside.com/2026/12/05/0",
-    "published": "2026-12-05T12:00:00.000Z",
-    "title": "\"Latte, Jed?\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/04/4",
-    "image": "https://featureassets.amuniversal.com/assets/afd29560e4850137cda5005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/04/4",
-    "published": "2026-12-04T12:04:00.000Z",
-    "title": "\"You know, it was just supposed to be a way to trick this little girl but off and on, I've been dressing up as a grandmother ever since.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/04/3",
-    "image": "https://featureassets.amuniversal.com/assets/dde77f50e9ef0137cf93005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/04/3",
-    "published": "2026-12-04T12:03:00.000Z",
-    "title": "The Angel of Migraines"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/04/2",
-    "image": "https://featureassets.amuniversal.com/assets/042ed8c0cdd60137c56b005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/04/2",
-    "published": "2026-12-04T12:02:00.000Z",
-    "title": "\"Uh-oh, Gladys. Looks like your Sidney has had too much to drink again.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/04/1",
-    "image": "https://featureassets.amuniversal.com/assets/32fd6e00e9ef0137cf93005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/04/1",
-    "published": "2026-12-04T12:01:00.000Z",
-    "title": "No caption 2026-12-04-1"
   }
 ]
