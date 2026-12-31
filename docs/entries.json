@@ -1,5 +1,40 @@
 [
   {
+    "guid": "https://www.thefarside.com/2026/12/31/4",
+    "image": "https://featureassets.amuniversal.com/assets/cbf595a0d8ba0137c959005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/31/4",
+    "published": "2026-12-31T12:04:00.000Z",
+    "title": "\"No, thank you. It's a little nutso out there for me right now.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/31/3",
+    "image": "https://featureassets.amuniversal.com/assets/c691ea80e85b0137cedf005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/31/3",
+    "published": "2026-12-31T12:03:00.000Z",
+    "title": "Where we get calamari blanc"
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/31/2",
+    "image": "https://featureassets.amuniversal.com/assets/5db8ee80cdd30137c56b005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/31/2",
+    "published": "2026-12-31T12:02:00.000Z",
+    "title": "\"Gad! Clear the dance floor here come the Nelsons again.\""
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/31/1",
+    "image": "https://featureassets.amuniversal.com/assets/37047420e6f80137ce50005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/31/1",
+    "published": "2026-12-31T12:01:00.000Z",
+    "title": "The party had been going splendidly and then Tantor saw the ivory keyboard."
+  },
+  {
+    "guid": "https://www.thefarside.com/2026/12/31/0",
+    "image": "https://featureassets.amuniversal.com/assets/6c2ff940fa850137d52f005056a9545d",
+    "link": "https://www.thefarside.com/2026/12/31/0",
+    "published": "2026-12-31T12:00:00.000Z",
+    "title": "\"No way am I going to that party tonight! I won't know anyone there, which means I'll be constantly introduced and you know I never learned how to shake!\""
+  },
+  {
     "guid": "https://www.thefarside.com/2026/12/30/4",
     "image": "https://featureassets.amuniversal.com/assets/41e18830dcca0137caaf005056a9545d",
     "link": "https://www.thefarside.com/2026/12/30/4",
@@ -663,40 +698,5 @@
     "link": "https://www.thefarside.com/2026/12/08/2",
     "published": "2026-12-08T12:02:00.000Z",
     "title": "Early plumbers"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/08/1",
-    "image": "https://featureassets.amuniversal.com/assets/2cf73180cdd40137c56b005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/08/1",
-    "published": "2026-12-08T12:01:00.000Z",
-    "title": "\"That won't be necessary, Carl. I think we can safely conclude that they're definitely not afraid of mice.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/08/0",
-    "image": "https://featureassets.amuniversal.com/assets/46ae5f20e85a0137cedf005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/08/0",
-    "published": "2026-12-08T12:00:00.000Z",
-    "title": "\"Oh, man! You must be looking for Apartment 3-G, Mary Worth, or one of those serious-type cartoons.\""
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/07/4",
-    "image": "https://featureassets.amuniversal.com/assets/fd058ae0e4790137cd9d005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/07/4",
-    "published": "2026-12-07T12:04:00.000Z",
-    "title": "Bird cellars"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/07/3",
-    "image": "https://featureassets.amuniversal.com/assets/f3214940e6f90137ce50005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/07/3",
-    "published": "2026-12-07T12:03:00.000Z",
-    "title": "No caption 2026-12-07-3"
-  },
-  {
-    "guid": "https://www.thefarside.com/2026/12/07/2",
-    "image": "https://featureassets.amuniversal.com/assets/e09cd5b0dcc90137caaf005056a9545d",
-    "link": "https://www.thefarside.com/2026/12/07/2",
-    "published": "2026-12-07T12:02:00.000Z",
-    "title": "Pirate school"
   }
 ]
